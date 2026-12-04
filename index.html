@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Gods and Cults - searchable list of the deities of the Roman world</title>
+<meta name="description" content="Search 151 gods, goddesses, spirits and cults of the Roman Empire: Roman, Greek, eastern and provincial deities, with other names, what people prayed for, rites, festivals, priesthoods, sacred sites and inscription counts.">
+<style>
+:root{--ink:#222;--muted:#666;--line:#e2ded6;--bg:#fff;--head:#f5f2ec;--accent:#7a2e1f}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.4}
+h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
+.intro{color:var(--muted);margin:0 0 14px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+form .wide{grid-column:1/-1}
+label{font-size:.8em;color:var(--muted);display:block}
+input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
+button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
+button.alt{background:#fff;color:var(--accent)}
+button:disabled{opacity:.5;cursor:wait}
+.btns{display:flex;gap:8px;align-items:end}
+#state{color:var(--muted);margin:6px 0 10px;min-height:1.4em}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-size:.85em;white-space:nowrap}
+tr.hit{cursor:pointer}
+tr.hit:hover,tr.hit.open{background:#faf7f1}
+.sub{color:var(--muted);font-size:.82em}
+.yr{white-space:nowrap}
+.src{font-size:.85em;max-width:260px}
+.how{background:var(--head);border:1px solid var(--line);border-radius:4px;padding:8px 14px;margin:0 0 14px;font-size:.92em}
+.how ol{margin:6px 0 0 18px;padding:0}
+.tag{display:inline-block;background:var(--head);border:1px solid var(--line);border-radius:10px;padding:0 8px;margin:1px 3px 1px 0;font-size:.8em}
+tr.det td{background:#fcfbf8}
+tr.det p{margin:4px 0}
+tr.det ul{margin:4px 0 4px 18px;padding:0}
+.lnk a{color:var(--accent)}
+.row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#more{width:auto;padding:8px 18px;margin:0}
+footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:640px){.src,th.src{display:none}}
+</style>
+</head>
+<body>
+<h1>Roman Gods and Cults</h1>
+<p class="intro">151 gods, goddesses, spirits and cults worshipped across the Roman Empire: the state gods, household spirits, Greek, mystery and eastern cults, and the gods of the provinces. Search by name (any spelling or the god it was matched with), place, or what people asked of the god, or filter by group, kind of being, sphere, gender or how widely it was worshipped. Click a row for rites, festivals, priests, sacred sites, sources and inscription counts.</p>
+<div class="how"><b>How to use this page</b><ol>
+<li>Type a name in the first box. Any spelling or other name works: &quot;iuppiter&quot; or &quot;zeus&quot; all find Jupiter.</li>
+<li>Use Place to find gods linked to a site or province, and the next box for what people prayed for or the rites, symbols, festival or priest (for example &quot;healing&quot;, &quot;bull&quot;, &quot;lupercalia&quot;).</li>
+<li>Narrow the list with the drop-down filters: group, kind of being, sphere, gender, worshippers, how widely worshipped and culture.</li>
+<li>Press Search. Pressing Search with every box empty lists all 151 entries.</li>
+<li>Click a row to open the full entry (other names, rites, festivals, priests, sacred sites, sources and inscription counts); click it again to close it.</li>
+<li>Use Sort by to order the results by name or by the number of inscriptions, and Clear to start again.</li>
+<li>The page address changes as you search, so you can copy it to share the same search.</li>
+</ol></div>
+<form id="form">
+  <div class="wide"><label for="q">Name (any spelling or other name, e.g. "iuppiter", "zeus", "sulis", "mithras")</label><input id="q" type="search" autocomplete="off"></div>
+  <div><label for="place">Place, province or site</label><input id="place" placeholder="e.g. bath, dacia, ostia"></div>
+  <div><label for="topic">Worshipped for, rites, symbols, festival or priest</label><input id="topic" placeholder="e.g. healing, bull, lupercalia, vestal"></div>
+  <div><label for="group">Group</label><select id="group"><option value="">Any</option></select></div>
+  <div><label for="being">Kind of being</label><select id="being"><option value="">Any</option></select></div>
+  <div><label for="domain">Sphere (domain)</label><select id="domain"><option value="">Any</option></select></div>
+  <div><label for="gclass">Gender of the god</label><select id="gclass"><option value="">Any</option></select></div>
+  <div><label for="wg">Worshippers</label><select id="wg"><option value="">Any</option><option value="men only">Men only</option><option value="women only">Women only</option></select></div>
+  <div><label for="pclass">How widely worshipped</label><select id="pclass"><option value="">Any</option></select></div>
+  <div><label for="culture">Culture of origin</label><select id="culture"><option value="">Any</option></select></div>
+  <div><label for="sort">Sort by</label><select id="sort"><option value="name">Name</option><option value="edh">Inscriptions (Empire)</option><option value="rib">Inscriptions (Britain)</option><option value="file">List order</option></select></div>
+  <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
+</form>
+<div id="state">Loading...</div>
+<div class="wrap"><table><thead><tr><th>Name</th><th>Group and kind</th><th>Sphere</th><th>Worshipped</th><th class="src">Inscriptions</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button></div>
+<footer>
+Compiled by computer and by hand from ancient writers, inscriptions and modern works. Gods are described as Romans saw them; Greek, Celtic and other gods the Romans matched with their own (<i>interpretatio Romana</i>) were never identical in practice. Thousands of gods known from a single inscription are not included.<br>
+Inscription counts: Epigraphic Database Heidelberg (EDH, CC BY-SA 4.0; Aarhus SDAM, Zenodo 7303886) for the Empire, counting Latin texts that name the god, so Greek-script inscriptions are not counted; <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0) for Britain. The data has been selected, merged and annotated from these sources and changed from the originals.<br>
+&copy; 2026 Mark Vickery. This list is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. See the LICENSE file for full details.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
