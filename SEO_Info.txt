@@ -1,12 +1,13 @@
 SEO_Info.txt - Roman Gods and Cults (index.html)
-Last_Updated: 04/12/2026 17:05
+Last_Updated: 04/12/2026 22:23
 
 Page title: Roman Gods and Cults - searchable list of the deities of the Roman world
-Meta description: Search 160 gods, goddesses, spirits and cults of the Roman Empire: Roman, Greek, eastern and provincial deities, with other names, what people prayed for, rites, festivals, priesthoods, sacred sites and inscription counts.
+Meta description: Search 164 gods, goddesses, spirits and cults of the Roman Empire: Roman, Greek, eastern and provincial deities, with other names, what people prayed for, rites, festivals, priesthoods, sacred sites and inscription counts.
 Heading (h1): Roman Gods and Cults
-Squarespace page address: to be confirmed by Mark (suggested: https://www.winchesterrtt.com/roman-gods)
+Squarespace page address: https://www.winchesterrtt.com/roman-gods (confirmed by Mark 04/12/2026; page works)
+Squarespace browser title: Roman Gods and Cults - searchable list of the deities of the Roman world — Winchester Rogue Traders
 GitHub Pages address (once published): (repository https://github.com/winchesterrtt-sudo/Roman_Deities_and_Demigods; address https://winchesterrtt-sudo.github.io/Roman_Deities_and_Demigods/)
 Keywords: Roman gods, Roman religion, Roman goddesses, Roman cults, Roman deities, interpretatio Romana, Mithras, Jupiter, Roman festivals, Roman priesthoods, Celtic gods Roman Britain
 
-Embed code for Squarespace (Code block; use once the GitHub address above is confirmed):
+Embed code for Squarespace (Code block; GitHub address confirmed):
 <iframe src="https://winchesterrtt-sudo.github.io/Roman_Deities_and_Demigods/" title="Roman Gods and Cults" width="100%" height="900" style="border:0;display:block" loading="lazy"></iframe>
