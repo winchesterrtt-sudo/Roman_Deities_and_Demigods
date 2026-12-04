@@ -3,6 +3,8 @@ ROMAN GODS AND CULTS
 
 Live page: https://www.winchesterrtt.com/roman-gods
 More Roman research tools:
+  People of the Roman World: https://www.winchesterrtt.com/roman-names
+  Roman History Timeline: https://www.winchesterrtt.com/roman-history-timeline
   Roman Military Units and Postings: https://www.winchesterrtt.com/roman-military-units
   Roman Offices, Ranks and Priesthoods: https://www.winchesterrtt.com/roman-offices
 Winchester Rogue Traders: https://www.winchesterrtt.com/

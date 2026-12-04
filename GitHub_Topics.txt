@@ -1,0 +1,27 @@
+GitHub_Topics.txt - Roman Gods and Cults
+Last_Updated: 04/12/2026 23:20
+
+Paste the line below into the Topics box on the repository's About cog (not the SEO keywords: those are for Squarespace).
+GitHub allows at most 20 topics per repository. Each must be lowercase, with hyphens instead of spaces, and no longer than 50 characters.
+
+roman-religion roman-gods roman-mythology ancient-rome roman-history latin-inscriptions epigraphy roman-britain celtic-religion mystery-cults roman-empire festivals priesthoods searchable-database open-data cc-by-sa digital-humanities javascript
+
+One per line (if the box takes only one at a time):
+roman-religion
+roman-gods
+roman-mythology
+ancient-rome
+roman-history
+latin-inscriptions
+epigraphy
+roman-britain
+celtic-religion
+mystery-cults
+roman-empire
+festivals
+priesthoods
+searchable-database
+open-data
+cc-by-sa
+digital-humanities
+javascript
