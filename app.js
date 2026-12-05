@@ -2,7 +2,7 @@
 (() => {
   const $ = id => document.getElementById(id);
   const PAGE = 100;
-  const FIELDS = ['q', 'place', 'topic', 'group', 'being', 'domain', 'gclass', 'wg', 'pclass', 'culture', 'sort'];
+  const FIELDS = ['q', 'place', 'topic', 'group', 'being', 'domain', 'gclass', 'wg', 'pclass', 'culture', 'tribe', 'sort'];
   let C = {}, ROWS = [], HAY = [], found = [], shown = 0;
 
   // Fold case and accents; I/J and U/V are interchangeable in Latin spellings
@@ -12,6 +12,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const match = (hay, q) => words(q).every(w => hay.includes(' ' + w));
   const split = s => String(s || '').split(';').map(x => x.trim()).filter(Boolean);
+  const tribeNames = s => split(s).map(x => x.replace(/\s*\(.*\)\s*$/, '').trim()).filter(Boolean);
 
   async function init() {
     $('state').textContent = 'Loading data...';
@@ -23,14 +24,14 @@
     const h = (r, ks) => ' ' + words(ks.map(k => r[C[k]]).join(' ')).join(' ');
     HAY = ROWS.map(r => ({
       name: h(r, ['name', 'ns', 'other']),
-      place: h(r, ['sites', 'locb', 'loce', 'prov', 'prev']),
+      place: h(r, ['sites', 'locb', 'loce', 'prov', 'prev', 'tribes']),
       topic: h(r, ['for', 'domain', 'rites', 'symbols', 'fest', 'priest', 'notes', 'type', 'sub'])
     }));
     const fill = (id, vals) => $(id).insertAdjacentHTML('beforeend',
       [...new Set(vals.filter(Boolean))].sort((a, b) => a.localeCompare(b)).map(v => `<option>${esc(v)}</option>`).join(''));
     fill('group', ROWS.map(r => r[C.group])); fill('being', ROWS.map(r => r[C.being]));
     fill('domain', ROWS.flatMap(r => split(r[C.domain]))); fill('gclass', ROWS.map(r => r[C.gclass]));
-    fill('pclass', ROWS.map(r => r[C.pclass])); fill('culture', ROWS.map(r => r[C.culture]));
+    fill('pclass', ROWS.map(r => r[C.pclass])); fill('culture', ROWS.map(r => r[C.culture])); fill('tribe', ROWS.flatMap(r => tribeNames(r[C.tribes])));
     const p = new URLSearchParams(location.search);
     FIELDS.forEach(f => { if (p.get(f)) $(f).value = p.get(f); });
     $('go').disabled = false;
@@ -52,6 +53,7 @@
       if (v('gclass') && r[C.gclass] !== v('gclass')) return;
       if (v('pclass') && r[C.pclass] !== v('pclass')) return;
       if (v('culture') && r[C.culture] !== v('culture')) return;
+      if (v('tribe') && !tribeNames(r[C.tribes]).includes(v('tribe'))) return;
       if (v('wg') && !fold(r[C.wgender]).startsWith(fold(v('wg')))) return;
       found.push(i);
     });
@@ -83,7 +85,7 @@
     return `<tr class="hit" tabindex="0"><td><b>${esc(g('name'))}</b><div class="sub">${esc(g('culture'))}</div></td>
 <td>${esc(g('group'))}<div class="sub">${esc(g('type'))}${g('being') ? ' · ' + esc(g('being')) : ''}</div></td>
 <td>${tags(g('domain'))}</td><td>${esc(g('pclass'))}<div class="sub">${esc(g('gender'))}</div></td><td class="src">${esc(ins)}</td></tr>
-<tr class="det" hidden><td colspan="5">${para('Also known as', g('other'))}${para('Worshipped for', g('for'))}${para('Rites and rituals', g('rites'))}${para('Where and by whom', g('prev'))}${para('Worshippers', g('wgender'))}${para('Sacred sites', g('sites'))}${para('Symbols and animals', g('symbols'))}${para('Festivals', g('fest'))}${para('Priesthood', g('priest'))}${para('How Romans saw the god', g('view'))}${para('Notes', g('notes'))}${g('prov') ? `<p class="sub">Inscriptions by province (EDH): ${esc(g('prov'))}</p>` : ''}${g('sources') ? `<p class="sub">Ancient sources: ${esc(g('sources'))}</p>` : ''}${g('upd') ? `<p class="sub">Last updated: ${esc(g('upd'))}</p>` : ''}</td></tr>`;
+<tr class="det" hidden><td colspan="5">${para('Also known as', g('other'))}${para('Worshipped for', g('for'))}${para('Rites and rituals', g('rites'))}${para('Where and by whom', g('prev'))}${para('Associated tribes', g('tribes'))}${para('Worshippers', g('wgender'))}${para('Sacred sites', g('sites'))}${para('Symbols and animals', g('symbols'))}${para('Festivals', g('fest'))}${para('Priesthood', g('priest'))}${para('How Romans saw the god', g('view'))}${para('Notes', g('notes'))}${g('prov') ? `<p class="sub">Inscriptions by province (EDH): ${esc(g('prov'))}</p>` : ''}${g('sources') ? `<p class="sub">Ancient sources: ${esc(g('sources'))}</p>` : ''}${g('upd') ? `<p class="sub">Last updated: ${esc(g('upd'))}</p>` : ''}</td></tr>`;
   }
 
   document.addEventListener('click', e => {

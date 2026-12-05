@@ -9,7 +9,7 @@ More Roman research tools:
   Roman Offices, Ranks and Priesthoods: https://www.winchesterrtt.com/roman-offices
 Winchester Rogue Traders: https://www.winchesterrtt.com/
 
-A searchable list of 164 gods, goddesses, spirits and cults of the Roman world:
+A searchable list of 183 gods, goddesses, spirits and cults of the Roman world:
 Roman, Greek, mystery and eastern, and provincial, with other names, what people
 prayed for, rites, festivals, priesthoods, sacred sites and inscription counts.
 It is a companion to "People of the Roman World" and the Roman Military Units list.
@@ -18,7 +18,7 @@ HOW TO SEARCH
 - Name: any spelling, the Roman name or another name (Iuppiter, Zeus, Tinia).
 - Place: sacred sites and places where inscriptions to the god were found.
 - Worshipped for, rites, symbols, festival or priest: free words.
-- Filters: group, kind of being, sphere, gender, worshippers, how widely worshipped, culture.
+- Filters: group, kind of being, sphere, gender, worshippers, how widely worshipped, culture, tribe.
 - Click a row for the full entry.
 
 FILES
