@@ -20,6 +20,11 @@ SOURCES AND THEIR LICENCES
   Social Dynamics in the Ancient Mediterranean project, Zenodo 7303886 v2.0.
   Licence: CC BY-SA 4.0. Used for the Inscriptions_Empire, Provinces_Empire and
   Location_Search_Empire columns (Latin texts that name the god).
+- GIST v1.1, Greek Inscriptions in Space and Time, by Kase, Hermankova and
+  Sobotkova (SDAM, Aarhus University), Zenodo 10139110. Licence: CC BY 4.0;
+  built from PHI Greek Inscriptions (Packard Humanities Institute) and
+  Trismegistos. Used for the same three columns (Greek texts that name the
+  god); names, places, dates and PHI numbers only, no texts reproduced.
 - Roman Inscriptions of Britain (RIB Online),
   https://romaninscriptionsofbritain.org/ , created by Scott Vanderbilt with
   Alex Mullen and others. Licence: CC BY 4.0 for the RIB texts. Used for the
