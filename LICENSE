@@ -20,6 +20,10 @@ SOURCES AND THEIR LICENCES
   Social Dynamics in the Ancient Mediterranean project, Zenodo 7303886 v2.0.
   Licence: CC BY-SA 4.0. Used for the Inscriptions_Empire, Provinces_Empire and
   Location_Search_Empire columns (Latin texts that name the god).
+- EDR, Epigraphic Database Roma (Sapienza University of Rome and partners),
+  EpiDoc edition v12, Zenodo 18468635. Licence: CC BY 4.0. Used for the
+  Inscriptions_Empire, Provinces_Empire and Location_Search_Empire columns
+  (Latin texts of Rome and Italy not in EDCS).
 - GIST v1.1, Greek Inscriptions in Space and Time, by Kase, Hermankova and
   Sobotkova (SDAM, Aarhus University), Zenodo 10139110. Licence: CC BY 4.0;
   built from PHI Greek Inscriptions (Packard Humanities Institute) and
