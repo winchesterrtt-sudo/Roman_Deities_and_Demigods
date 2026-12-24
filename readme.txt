@@ -9,7 +9,7 @@ More Roman research tools:
   Roman Offices, Ranks and Priesthoods: https://www.winchesterrtt.com/roman-offices
 Winchester Rogue Traders: https://www.winchesterrtt.com/
 
-A searchable list of 633 gods, goddesses, spirits and cults of the Roman world:
+A searchable list of 684 gods, goddesses, spirits and cults of the Roman world:
 Roman, Greek, mystery and eastern, and provincial, with other names, what people
 prayed for, rites, festivals, priesthoods, sacred sites and inscription counts.
 It is a companion to "People of the Roman World" and the Roman Military Units list.
@@ -37,6 +37,11 @@ Then upload the changed files to the GitHub repository.
 LIMITS
 Inscription counts are of Latin texts only and only for the god's own name.
 Gods known from a single inscription are not included.
+
+Gods of Phrygia, Lycaonia and Crete are taken in part from MAMA XI
+(P. Thonemann and others, CC BY-NC-SA 3.0) and the Cretan Institutional
+Inscriptions (I. Vagionakis, CC BY-NC-SA 4.0); facts only.
+Prayers in the ancient scripts of north Arabia are counted from the OCIANA corpus (2017).
 
 Ancient texts: Appian, Arrian, Athenaeus, Ausonius, Cassius Dio, Cicero, Diogenes Laertius, Herodian, Josephus, Juvenal, Livy, Lucian, Martial, Ovid, Philostratus, Plutarch, Silius Italicus, Statius, Suetonius, Tacitus, Valerius Maximus and Xenophon were read in the digital editions of the Perseus Digital Library (https://www.perseus.tufts.edu/, CC BY-SA 4.0). Athenaeus is the translation by C. D. Yonge (1854). Letters of Cassiodorus: the translation by Thomas Hodgkin (1886), from Project Gutenberg. Coins: Online Coins of the Roman Empire (OCRE) and Coinage of the Roman Republic Online (CRRO), American Numismatic Society (https://numismatics.org/ocre/, ODbL 1.0). Artemidorus, Galen, Philo and Polyaenus were read in the First1KGreek editions of the Open Greek and Latin Project (CC BY-SA 4.0). Aurelius Victor, Catullus, Claudian, Curtius Rufus, the Epitome de Caesaribus, Festus, Horace, Lucan, Macrobius, Persius, Propertius, Rutilius Namatianus and Tibullus were read in the Latin texts of the Tesserae Project (UB Public License 1.0). Other authors come from The Latin Library and from older translations, out of copyright. Facts were taken from these texts and put in new words.
 
