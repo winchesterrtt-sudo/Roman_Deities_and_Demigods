@@ -1,4 +1,4 @@
-/* Roman Gods and Cults: search page. Reads data/deities.json (built by scripts/build_site_data.py) and searches it in the browser. */
+/* Roman Gods and Cults: search page. Reads data/deities.json and searches it in the browser. */
 (() => {
   const $ = id => document.getElementById(id);
   const PAGE = 100;
